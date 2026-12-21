@@ -1,0 +1,6 @@
+{
+  "name": "Ghost Window",
+  "description": "Launch a fully transparent floating overlay window using Display over other apps permission.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

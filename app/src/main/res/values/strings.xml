@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Ghost Window</string>
+    <string name="app_tagline">Transparent floating overlay</string>
+
+    <!-- Status Badges -->
+    <string name="status_running">LIVE</string>
+    <string name="status_ready">READY</string>
+    <string name="status_permission_needed">PERMISSION</string>
+
+    <!-- Hero -->
+    <string name="hero_title_running">Floating window is active</string>
+    <string name="hero_subtitle_running">A fully transparent layer is running over other apps. Touches pass cleanly through it.</string>
+    <string name="hero_title_idle">Invisible floating window</string>
+    <string name="hero_subtitle_idle">Runs a completely transparent window using Display over other apps permission—staying active until stopped.</string>
+    <string name="hero_title_permission">Permission required first</string>
+    <string name="hero_subtitle_permission">Allow “Display over other apps” so this app can create a floating overlay window.</string>
+
+    <!-- Preview Badge -->
+    <string name="preview_badge_invisible">100% Transparent</string>
+    <string name="preview_badge_peek">Border Peek On</string>
+    <string name="preview_badge_fullscreen">Full Screen</string>
+    <string name="preview_badge_box">Floating Box</string>
+
+    <!-- Buttons -->
+    <string name="action_launch">Launch in Floating Window</string>
+    <string name="action_grant_and_launch">Grant Permission &amp; Launch</string>
+    <string name="action_stop">Stop Floating Window</string>
+    <string name="action_make_transparent">Make Screen Transparent</string>
+    <string name="action_make_transparent_hint">No overlay permission needed · shows a small restore button</string>
+    <string name="action_restore_ui">Restore</string>
+    <string name="action_open_settings">Open App Info (Force Stop)</string>
+    <string name="action_grant_permission">Allow</string>
+
+    <!-- Permission Row -->
+    <string name="permission_title">Display over other apps</string>
+    <string name="permission_granted">Granted — ready to launch</string>
+    <string name="permission_denied">Required to draw floating window</string>
+    <string name="notification_permission_title">Running notification</string>
+    <string name="notification_permission_desc">Lets Android show the active status and quick stop button</string>
+    <string name="notification_permission_granted">Enabled</string>
+    <string name="notification_permission_optional">Optional</string>
+
+    <!-- Settings Card -->
+    <string name="section_window_options">Window options</string>
+    <string name="option_window_mode">Window area</string>
+    <string name="mode_full_screen">Full screen</string>
+    <string name="mode_floating_box">Floating box</string>
+    <string name="option_peek_border">Show faint border</string>
+    <string name="option_peek_border_desc">Off by default (fully invisible). Turn on to verify the window edges.</string>
+    <string name="option_minimize_on_launch">Minimize app on launch</string>
+    <string name="option_minimize_on_launch_desc">Automatically return to your home screen after starting the window.</string>
+
+    <!-- Force Stop Guide -->
+    <string name="section_how_to_stop">How to force stop</string>
+    <string name="guide_step_1">Tap Open App Info below, or go to Settings → Apps → Ghost Window.</string>
+    <string name="guide_step_2">Tap Force stop and confirm to immediately close the floating window.</string>
+    <string name="guide_step_3">You can also stop it anytime from the notification or Stop button above.</string>
+
+    <!-- Running Details -->
+    <string name="label_uptime">Active time</string>
+    <string name="label_visibility">Visibility</string>
+    <string name="label_visibility_invisible">Transparent</string>
+    <string name="label_visibility_peek">Outline only</string>
+    <string name="label_touch">Touch input</string>
+    <string name="label_touch_passthrough">Pass-through</string>
+
+    <!-- Notification -->
+    <string name="notif_channel_name">Floating Window Status</string>
+    <string name="notif_channel_desc">Shows when the transparent floating window is running</string>
+    <string name="notif_title">Ghost Window is running</string>
+    <string name="notif_text_transparent">Transparent floating window active • Tap to open</string>
+    <string name="notif_text_border">Floating window active (border peek on) • Tap to open</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <!-- Feedback / Content Descriptions -->
+    <string name="error_overlay_failed">Could not start the floating window. Please check Display over other apps permission.</string>
+    <string name="cd_app_logo">Ghost Window logo</string>
+    <string name="cd_stage_preview">Interactive preview of the transparent floating window</string>
+    <string name="cd_permission_icon">Permission status indicator</string>
+    <string name="cd_stop_icon">Stop floating window</string>
+    <string name="cd_launch_icon">Launch floating window</string>
+    <string name="cd_settings_icon">Open Android app info to force stop</string>
+    <string name="cd_border_icon">Toggle faint border outline</string>
+    <string name="cd_minimize_icon">Toggle minimize app on launch</string>
+    <string name="cd_transparent_icon">Make screen transparent without floating window</string>
+    <string name="cd_restore_icon">Restore app window</string>
+</resources>
